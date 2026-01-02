@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050505;
+  font-family: sans-serif;
+}
+
+/* Efecto Hover para las cartas */
+.game-card:hover {
+  transform: translateY(-5px);
+  border-color: #7000ff !important;
+  box-shadow: 0 10px 20px rgba(112, 0, 255, 0.2);
+}
